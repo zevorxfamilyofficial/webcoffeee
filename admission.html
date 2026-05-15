@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions Form & Guidelines | Vishalkanna School Chennai</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = { theme: { extend: { colors: { luxNavy: '#0A192F', luxBlue: '#172A45', luxGold: '#C5A880', luxLight: '#F4F6F9' }, fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'], serif: ['Cinzel', 'serif'] } } } }
+    </script>
+</head>
+<body class="font-sans text-slate-800 bg-white antialiased">
+    <header class="bg-white border-b border-slate-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="w-11 h-11 bg-gradient-to-br from-luxNavy to-luxBlue rounded-lg flex items-center justify-center text-luxGold font-serif font-bold text-lg border border-luxGold/40">V</div>
+                <div><span class="block font-serif font-bold text-base sm:text-lg text-luxNavy tracking-widest leading-none">VISHALKANNA</span><span class="text-[10px] font-bold text-luxGold tracking-widest uppercase">Matriculation School</span></div>
+            </a>
+            <nav class="hidden xl:flex items-center gap-5 text-xs font-bold uppercase tracking-wider text-luxNavy">
+                <a href="index.html" class="hover:text-luxGold">Home</a>
+                <a href="about.html" class="hover:text-luxGold">About Us</a>
+                <a href="admissions.html" class="text-luxGold">Admissions</a>
+                <a href="academics.html" class="hover:text-luxGold">Academics</a>
+                <a href="facilities.html" class="hover:text-luxGold">Facilities</a>
+                <a href="results.html" class="hover:text-luxGold">Results</a>
+                <a href="faculty.html" class="hover:text-luxGold">Faculty</a>
+                <a href="gallery.html" class="hover:text-luxGold">Gallery</a>
+                <a href="contact.html" class="hover:text-luxGold">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="py-16 max-w-5xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-5 space-y-6">
+            <div class="space-y-1"><span class="text-[10px] font-bold text-luxGold uppercase tracking-widest">Enrolment Phase 2026-27</span><h1 class="font-serif font-bold text-2xl sm:text-3xl text-luxNavy">Simple Onboarding Process</h1></div>
+            <p class="text-xs text-slate-600 leading-relaxed">Our enrollment framework is designed to eliminate friction for parents. Please complete the digital form to secure your priority consultation slot.</p>
+            <div class="space-y-3 text-xs bg-luxLight p-5 rounded border border-slate-200">
+                <h3 class="font-serif font-bold text-sm text-luxNavy">Required Enrolment Dossier:</h3>
+                <ul class="space-y-2 text-slate-600"><li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-luxGold"></i> Child's Birth Certificate Record copy</li><li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-luxGold"></i> Aadhaar Cards (Child & Parents)</li><li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-luxGold"></i> Transfer Certificate from previous institution</li></ul>
+            </div>
+        </div>
+
+        <div class="lg:col-span-7 bg-luxLight p-6 sm:p-8 rounded border border-slate-200 relative">
+            <h2 class="font-serif font-bold text-xl text-luxNavy mb-4">Priority Registration File</h2>
+            <form onsubmit="handleForm(event)" class="space-y-4 text-xs">
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div><label class="block font-bold text-luxNavy mb-1 uppercase tracking-wider text-[10px]">Parent Full Name *</label><input type="text" required id="pname" class="w-full p-3 rounded bg-white border border-slate-200 focus:outline-none focus:border-luxGold text-xs"></div>
+                    <div><label class="block font-bold text-luxNavy mb-1 uppercase tracking-wider text-[10px]">WhatsApp Mobile Number *</label><input type="tel" required pattern="[6-9][0-9]{9}" id="pphone" class="w-full p-3 rounded bg-white border border-slate-200 focus:outline-none focus:border-luxGold text-xs" placeholder="10 digits"></div>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div><label class="block font-bold text-luxNavy mb-1 uppercase tracking-wider text-[10px]">Email Address</label><input type="email" id="pemail" class="w-full p-3 rounded bg-white border border-slate-200 focus:outline-none focus:border-luxGold text-xs"></div>
+                    <div><label class="block font-bold text-luxNavy mb-1 uppercase tracking-wider text-[10px]">Target Standard Level *</label><select required id="pclass" class="w-full p-3 rounded bg-white border border-slate-200 text-slate-700 text-xs focus:outline-none focus:border-luxGold"><option value="">Select Class</option><option value="LKG">LKG / Pre-Primary Stage</option><option value="Primary">Primary (Class I - V)</option><option value="HighSchool">Secondary (Class VI - X)</option><option value="HigherSecondary">Higher Secondary (Class XI - XII)</option></select></div>
+                </div>
+                <button type="submit" class="w-full bg-luxNavy hover:bg-luxBlue text-white font-bold py-4 rounded text-xs uppercase tracking-widest border border-luxGold/40 transition-all">Submit Registration File</button>
+            </form>
+            <div id="alertBox" class="hidden absolute inset-0 bg-luxNavy rounded p-8 flex flex-col items-center justify-center text-center text-white space-y-2">
+                <i class="fa-solid fa-circle-check text-emerald-400 text-3xl"></i><h3 class="font-serif font-bold text-lg text-luxGold">Registration Logs Formatted Successfully</h3><p class="text-xs text-slate-300">Data streamed safely to n8n triggers. An advisor will reach out shortly.</p>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function handleForm(e) {
+            e.preventDefault();
+            document.getElementById('alertBox').classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>

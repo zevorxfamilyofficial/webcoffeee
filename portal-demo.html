@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sovereign Parents Cloud Login | LMS Interface</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = { theme: { extend: { colors: { luxNavy: '#0A192F', luxBlue: '#172A45', luxGold: '#C5A880', luxLight: '#F4F6F9' }, fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'], serif: ['Cinzel', 'serif'] } } } }
+    </script>
+</head>
+<body class="font-sans text-slate-800 bg-luxLight antialiased min-h-screen flex flex-col justify-between">
+    <header class="bg-white border-b border-slate-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="w-11 h-11 bg-gradient-to-br from-luxNavy to-luxBlue rounded-lg flex items-center justify-center text-luxGold font-serif font-bold text-lg border border-luxGold/40">V</div>
+                <div><span class="block font-serif font-bold text-base sm:text-lg text-luxNavy tracking-widest leading-none">VISHALKANNA</span><span class="text-[10px] font-bold text-luxGold tracking-widest uppercase">School Connected Node</span></div>
+            </a>
+            <a href="index.html" class="text-xs font-bold uppercase tracking-wider text-luxNavy hover:text-luxGold transition-colors"><i class="fa-solid fa-arrow-left-long mr-2"></i>Exit Dashboard</a>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 w-full py-12 flex-1 flex flex-col justify-center">
+        <div class="bg-luxNavy p-2 rounded-xl shadow-2xl border border-luxGold/20 w-full overflow-hidden">
+            <div class="bg-slate-950 p-4 rounded-t-lg flex items-center justify-between border-b border-white/5">
+                <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-red-500"></span><span class="w-2.5 h-2.5 rounded-full bg-yellow-500"></span><span class="w-2.5 h-2.5 rounded-full bg-green-500"></span><span class="text-[9px] font-mono text-slate-500 ml-2">https://portal.vishalkannaschool.edu.in/dashboard</span></div>
+                <span class="bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-[9px] font-bold px-2 py-0.5 rounded uppercase tracking-wider">LMS Sandbox Operational Mode</span>
+            </div>
+            
+            <div class="grid md:grid-cols-12 min-h-[340px] text-white">
+                <div class="md:col-span-3 bg-luxNavy p-4 space-y-3 text-xs font-semibold border-r border-white/5">
+                    <span class="block text-luxGold text-[9px] font-bold tracking-widest uppercase pb-2 border-b border-white/5">Parent Framework</span>
+                    <a href="#portal" class="block bg-white/5 text-white p-2 rounded"><i class="fa-solid fa-chart-pie mr-2 text-luxGold"></i>Overview Tracker</a>
+                    <a href="#portal" class="block text-slate-400 p-2"><i class="fa-solid fa-calendar-check mr-2"></i>Live Attendance</a>
+                    <a href="#portal" class="block text-slate-400 p-2"><i class="fa-solid fa-receipt mr-2"></i>Fees Registry</a>
+                </div>
+                <div class="md:col-span-9 bg-luxBlue p-6 space-y-6">
+                    <div><span class="text-[9px] text-slate-400 uppercase tracking-widest font-bold font-sans">Active Student Node</span><h2 class="font-serif text-lg text-white font-bold">Anirudh Raghavan (Class VIII-A)</h2></div>
+                    <div class="grid grid-cols-3 gap-4 text-center">
+                        <div class="p-3 bg-white/5 border border-white/10 rounded"><span class="block text-[10px] text-slate-400 uppercase">Monthly Attendance</span><strong class="block text-xl font-serif text-emerald-400 mt-0.5">98.4%</strong></div>
+                        <div class="p-3 bg-white/5 border border-white/10 rounded"><span class="block text-[10px] text-slate-400 uppercase">Latest Exam Status</span><strong class="block text-xl font-serif text-luxGold mt-0.5">Grade A1</strong></div>
+                        <div class="p-3 bg-white/5 border border-white/10 rounded"><span class="block text-[10px] text-slate-400 uppercase">Pending Fee Slips</span><strong class="block text-xl font-serif text-slate-300 mt-0.5">00 Outstanding</strong></div>
+                    </div>
+                    <div class="p-3 bg-white/5 border-l-2 border-luxGold text-xs"><strong class="text-luxGold font-bold">Principal Circular Loop:</strong><p class="text-slate-300 text-[11px] mt-0.5 leading-relaxed">Inter-House Coding & Advanced Robotics registrations close this Friday afternoon. Attendance for senior cycles remains mandatory.</p></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-luxNavy border-t border-white/10 text-center py-4 text-[10px] text-slate-500">
+        Secure Enterprise Parental Loop Management Node. &copy; 2026 Vishalkanna Systems.
+    </footer>
+</body>
+</html>
